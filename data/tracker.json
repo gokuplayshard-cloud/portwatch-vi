@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:31:45.959Z",
+  "updated": "2026-12-08T10:19:50.656Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3467,7 +3467,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1100,
+        "stars": 1101,
         "pushedAt": "2026-12-07T13:08:31Z"
       }
     },
@@ -3675,7 +3675,7 @@
       "language": "Rust",
       "stars": 86,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-08T07:11:57Z",
+      "pushedAt": "2026-12-08T08:09:49Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -3798,7 +3798,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 43,
+      "stars": 42,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -8899,13 +8899,6 @@
       "pushedAt": "2026-11-30T07:15:57Z"
     },
     {
-      "repo": "lobomfz/VIctory-xmem",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-11-30",
-      "pushedAt": "2026-11-30T00:51:10Z"
-    },
-    {
       "repo": "AzaharPlus/shadPS4Plus",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -11125,26 +11118,42 @@
       "pushedAt": "2026-12-08T07:00:57Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-08",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "gitlab.com/Lostdays/fivem-mod-menu",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-08",
       "pushedAt": "2026-12-08T06:21:15.402Z"
+    },
+    {
+      "repo": "AutumnRM/GTA6-RADIO",
+      "reason": "thin (substance 11)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-08T09:38:30Z"
+    },
+    {
+      "repo": "sdli1995/dlssg_for_sm86",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-06T23:53:52Z"
+    },
+    {
+      "repo": "sov87/larp-weather-fix",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-07T08:28:47Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted ajeuphoria/gta6-review-sentiment (possible effort, substance 37)."
-    },
     {
       "date": "2026-12-08",
       "kind": "new",
@@ -11223,17 +11232,17 @@
     {
       "date": "2026-12-08",
       "kind": "new",
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
       "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 61)."
     },
     {
       "date": "2026-12-08",
       "kind": "new",
       "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (possible effort, substance 50)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77)."
     },
     {
       "date": "2026-12-08",
@@ -11293,12 +11302,12 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted MehrsamMod/MaureBox (possible effort, substance 40)."
+      "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 91)."
     },
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 85)."
+      "text": "Scout spotted MehrsamMod/MaureBox (possible effort, substance 40)."
     },
     {
       "date": "2026-12-08",
@@ -11499,6 +11508,11 @@
       "date": "2026-12-08",
       "kind": "new",
       "text": "Scout spotted letilav0/VISE (possible effort, substance 77)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted lobomfz/VIctory-xmem (possible effort, substance 83)."
     },
     {
       "date": "2026-12-08",
@@ -11726,12 +11740,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-08T07:31:45.959Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 157 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-08T07:31:45.959Z",
+    "lastRun": "2026-12-08T10:19:50.656Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 159 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-08T10:19:50.656Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
+      "outlet": "PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2gxUnRXN2F3a3luMmo3N3g4TjU0SlBzd25sR1VVZDFES25nR05lOXVseHVwdEs1dWl0dTN6cEI3S2NmcG5Pa04tWXVSODlucVNmQTNwNGpjQnZkWElZYkdZb0JUOGc5Y3pKZENiM213U2ZtYVNmOWE5RVhnNjZTcnJmdUl2RmdNT3Nfd1VUUEZ1QjMtMzBUTm1uM1daM2Q2QlBob1BhMGF2UHU3N25EdVgwekJuRHYtdHNPQy1iWQ?oc=5",
+      "date": "2026-12-08T10:03:32.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Leaks point to a USD 40 standalone GTA 6 Online launching May 1, 2027",
+      "outlet": "eGamers.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWE85UmRDcUh3dVhuVUg1YVJ0REYyZkNvamZQUmtHczFkUWdrdlVTRGhGQjdBVVhPdWk0T0pwd0kwdnh0VHMwWEk3WElpTlJ3eHVKRFRiVGJQNVhaYnctdXRqYVR3Q18tR3FrUnIyWjJLRWVsMGpnT3pNVG8tQTFYOEpsa0JIdUxBQi1rblhueVFvdw?oc=5",
+      "date": "2026-12-08T07:30:30.000Z",
+      "via": "Google News"
+    },
     {
       "title": "'GTA 6' on PC update: What we know about when it releases",
       "outlet": "Mashable",
@@ -11742,9 +11770,9 @@
     {
       "title": "Player transfers GTA 6 PS5 save to PC port for improved performance, sparking debate",
       "outlet": "Notebookcheck",
-      "link": "https://www.notebookcheck.net/Player-transfers-GTA-6-PS5-save-to-PC-port-for-improved-performance-sparking-debate.1471199.0.html",
-      "date": "2026-12-07T21:22:00.000Z",
-      "via": "Bing News"
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGhXQ1NQaUdIdWhqcXAwZXZJMjd1Y0dwendOUllEQXlGcVJhUm5MMHdoRTV0NXdzMXlabTBxS2tRdnFUbGlsZmVCMXgtc1lGek12ZjBweEs0cGs2S2NqckxMMHl4ZDJCc1JaWUQ5a2F4MkdjNXdqRkhFRkZJWFNzRU1OSkVuQ2N6ZE1CbGpzSndwNmpvaGJpdFA2X1ExREQ0bjc5QVZyNGRVb3ZEMFZTclJ3ckdwMk1EbUprdnNmZjNqZVRiQ3Nj?oc=5",
+      "date": "2026-12-08T04:23:00.000Z",
+      "via": "Google News"
     },
     {
       "title": "GTA 6 PC port is coming: When can gamers get it, and will you have to buy Rockstar's blockbuster all over",
@@ -11917,30 +11945,16 @@
     {
       "title": "Mudahar: PS5 emulation could let GTA 6 run on PC before a native release",
       "outlet": "SomeOrdinaryGamers on MSN",
-      "link": "https://www.msn.com/en-us/gaming/gaming-platforms/mudahar-ps5-emulation-could-let-gta-6-run-on-pc-before-a-native-release/vi-AA2fJT6u",
+      "link": "https://www.msn.com/en-us/gaming/pc-games/mudahar-ps5-emulation-could-let-gta-6-run-on-pc-before-a-native-release/vi-AA2fJT6u",
       "date": "2026-12-07T02:50:42.000Z",
       "via": "Bing News"
     },
     {
       "title": "GTA 6 live: Take-Two Interactive quietly reveals key PC port detail",
       "outlet": "Indy100 on MSN",
-      "link": "https://www.msn.com/en-us/news/other/gta-6-live-take-two-interactive-quietly-reveals-key-pc-port-detail/ar-AA2j1nFb?ocid=BingNewsVerp",
+      "link": "https://www.msn.com/en-us/news/other/gta-6-live-take-two-interactive-quietly-reveals-key-pc-port-detail/ar-AA2j1nFb",
       "date": "2026-12-07T02:23:25.000Z",
       "via": "Bing News"
-    },
-    {
-      "title": "Unofficial GTA 6 PC Port is Making Big Progress Again",
-      "outlet": "OpenCritic",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkg1a2pmRXNzdVNCOG96a2MtSXVod3NUVmJybE93bjk0SVJiZlBjc0lMT0JrNW02WXYzeXB2UXdoVVhIbzVlVEs1N1VTblYtSUVKb2RLWi15Nm8yem42VFlFOGh1elNuMmtYdi1zLXZJaU5DQ0wtSVViRDNkSHRDclNFOXdjYWt6WTk2c2RkVFM?oc=5",
-      "date": "2026-12-06T23:35:11.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two Targets 11 GitHub Repositories Over Unofficial GTA 6 PC Build",
-      "outlet": "gadget.qoo10.co.id",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXJieHJENVVhdTNwZTA4b0NBTnRuQXBFMVlnaVlTdFFiY1lJUG9nS1hvTnhEWDlpal81eXY1RGREZEFXeVRmYVlIYmJxNl9MZGRKZ3pUWUlULTBnaVdWWnFDRnV5aGpUZVBWcG94WVJWS2pUWHY2dkF1MGpyRTBiNkdlRkFiSi1RbHNLM19hcXJ1TjFB?oc=5",
-      "date": "2026-12-06T17:42:24.000Z",
-      "via": "Google News"
     }
   ],
   "dmca": [
