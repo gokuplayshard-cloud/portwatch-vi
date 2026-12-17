@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:07:57.208Z",
+  "updated": "2026-12-17T09:56:10.604Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3471,7 +3471,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1235,
+        "stars": 1237,
         "pushedAt": "2026-12-16T12:51:13Z"
       }
     },
@@ -3729,7 +3729,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1",
       "language": "Rust",
-      "stars": 194,
+      "stars": 196,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-14T05:19:05Z",
       "defaultBranch": "main",
@@ -12815,6 +12815,27 @@
       "pushedAt": "2026-12-15T11:35:41Z"
     },
     {
+      "repo": "MelvuAPP/USix",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T07:47:36Z"
+    },
+    {
+      "repo": "INTJ2k/Dispatch-Saver",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T07:33:41Z"
+    },
+    {
+      "repo": "Leering/PandaMart",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-16T19:37:09Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12823,11 +12844,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-17",
-      "kind": "new",
-      "text": "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52)."
-    },
     {
       "date": "2026-12-17",
       "kind": "new",
@@ -12841,12 +12857,12 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
+      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
     },
     {
       "date": "2026-12-17",
@@ -12891,12 +12907,17 @@
     {
       "date": "2026-12-17",
       "kind": "new",
+      "text": "Scout spotted Americas-Launcher-desktop/AmericasLauncher (possible effort, substance 66)."
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "new",
       "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 72)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 83)."
+      "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 79)."
     },
     {
       "date": "2026-12-17",
@@ -13046,12 +13067,17 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 90)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 98)."
+      "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "new",
+      "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
     },
     {
       "date": "2026-12-17",
@@ -13077,11 +13103,6 @@
       "date": "2026-12-17",
       "kind": "new",
       "text": "Scout spotted atrawgn/FEFP (possible effort, substance 91)."
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "new",
-      "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
     },
     {
       "date": "2026-12-17",
@@ -13481,9 +13502,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-17T07:07:57.208Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 178 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-17T07:07:57.208Z",
+    "lastRun": "2026-12-17T09:56:10.604Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 179 new candidates, 0 flagged, 5 errors.",
+    "lastDmcaCheck": "2026-12-17T09:56:10.604Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -13628,6 +13649,13 @@
       "via": "Google News"
     },
     {
+      "title": "GTA: Vice City Stories Runs Inside GTA 6 via Third-Party Emulator",
+      "outlet": "hi-Tech.ua",
+      "link": "https://hi-tech.ua/en/gta-vice-city-stories-runs-inside-gta-6-via-third-party-emulator/",
+      "date": "2026-12-16T12:18:00.000Z",
+      "via": "Bing News"
+    },
+    {
       "title": "GTA 6 PC port update: Current status explored",
       "outlet": "Sportskeeda Tech",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeE5GODE5OHN6U2t2QUlqcDBWQ1hqcHZ0SlRSLUZNaFAxWUFaSXdKZjh3MVVzajNiYXNVMm40VlNhYnVwbWg5ZlJGd29VeU9FdUs0Z0dVbVdxZXhEMzVVSTRNaTc5ejBVQzMyclZJUV9TOVZCSmE1Z3N5eWlDa0ljRC01N1d3b05Jb3E3MnFn?oc=5",
@@ -13688,13 +13716,6 @@
       "outlet": "TweakTown",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTXpoY1ZFMmh1b0dWR2pNZzk4VmhWcll1WEhMTFpCZmh6T2VwenR1QkFvM1lKTmptV1JGUW0yQzltbGN3cnFPRlpleHM0WXRwMVlRRjZ0QTRwR3NaeXpoZHZPbmh2aFZfQXI2QzRQX0tHM2dEMFVnMGFBSWtuLTFTOVBBTGVtRHBEUndVNGRDTFBLMGRWbTBvSHpVTkx2MERtcDlIbGJhazRRRTZrRTEyQk8xWjR3LTM0b3lxN3FIb2NCNDFKOE9COG5odzJTSWxkam1CVHp2VkpBb0djaHNYYlhDYTV0MlJMd0RHQTFfSW5vczVa?oc=5",
       "date": "2026-12-15T22:02:02.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Liberty City DLC: 0 Announced, 192 GB Leak",
-      "outlet": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUl1TFBaQWZaU3p0am5fbHk4c2NOX2lKaEhXd05jRlF0cTMwc01BbXA5a2F2UmkyR2tfWEhDYUlFeUllM1RSSzNLQVRQd3BPQmNtUm4yWTFRdVg0eFVqOXp2UUFhckpjcVhpVTVfajI3c2E0Z1pxWU1ZbVdmY0tfMFYtQkpyaXc1TUVzaHJkTXE?oc=5",
-      "date": "2026-12-15T22:01:15.000Z",
       "via": "Google News"
     }
   ],
