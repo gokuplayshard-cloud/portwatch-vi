@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:45:47.875Z",
+  "updated": "2026-12-18T18:56:03.118Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1701,7 +1701,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1810,
+        "stars": 1808,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3471,7 +3471,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1257,
+        "stars": 1258,
         "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
@@ -13024,13 +13024,6 @@
       "pushedAt": "2026-12-18T15:13:10Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-18",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "gitlab.com/vicetwice/viceradio",
       "reason": "thin (substance 30)",
       "auto": true,
@@ -13050,13 +13043,55 @@
       "auto": true,
       "seenAt": "2026-12-18",
       "pushedAt": "2026-12-18T13:19:32.258Z"
+    },
+    {
+      "repo": "zslabber/Pinecone",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T18:06:42Z"
+    },
+    {
+      "repo": "scobastic/VI-Pulse",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T18:53:33Z"
+    },
+    {
+      "repo": "Aciseus/Nyxara",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T18:38:08Z"
+    },
+    {
+      "repo": "rsc-pl/UNBURGER-Xenoblade-Recomp-Launcher",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T13:44:56Z"
+    },
+    {
+      "repo": "dannyboland/snet",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-11-22T13:09:29Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted JonathaXzz/pinga (possible effort, substance 40)."
+      "text": "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 49)."
     },
     {
       "date": "2026-12-18",
@@ -13066,7 +13101,17 @@
     {
       "date": "2026-12-18",
       "kind": "new",
+      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
       "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
@@ -13076,17 +13121,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
       "text": "Scout spotted Amaterasu-leox/portfolio-gta6 (tool, substance 52)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
@@ -13102,11 +13137,6 @@
       "date": "2026-12-18",
       "kind": "new",
       "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 43)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted alexec0de/GTA6OptimizationPort (possible effort, substance 35)."
     },
     {
       "date": "2026-12-18",
@@ -13176,7 +13206,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 60)."
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
@@ -13186,7 +13216,12 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
+      "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 60)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 75)."
     },
     {
       "date": "2026-12-18",
@@ -13211,11 +13246,6 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
       "text": "Scout spotted Vorlain/XboxRecomp-AutoToolkits (possible effort, substance 54)."
     },
     {
@@ -13236,7 +13266,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 98)."
+      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 97)."
     },
     {
       "date": "2026-12-18",
@@ -13251,7 +13281,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Minelliam-dev/Ybox (possible effort, substance 45)."
+      "text": "Scout spotted Minelliam-dev/Ybox (possible effort, substance 43)."
     },
     {
       "date": "2026-12-18",
@@ -13286,12 +13316,12 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 75)."
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
+      "text": "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 75)."
     },
     {
       "date": "2026-12-18",
@@ -13337,6 +13367,11 @@
       "date": "2026-12-18",
       "kind": "new",
       "text": "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 62)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 43)."
     },
     {
       "date": "2026-12-18",
@@ -13719,12 +13754,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-18T15:45:47.875Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 180 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-18T15:45:47.875Z",
+    "lastRun": "2026-12-18T18:56:03.118Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 182 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-18T18:56:03.118Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6′ s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+      "outlet": "Kotaku",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamdxamZJbThoT2pWU0pQMTROZE14cnZVMVZSTnJrS0l2SUtqU0E1UzlYS0lVMmtuY25rM3dFRmhiYTFXb0J3TVBNZWxKSThtRDF2UkNHMjhZTEFBajhFOXhGMDcyNzhlZFZ3aDhPQmVzUG1DRlpBVjNPNi14UTYwbmtMQkp3bkxDZGcxYmdVdk52Z2h1eGJoekJJTTFROWZZTlBsa0pyaFM1bnVyY0xOYTJWRFlsNGp4Yk9TR0plNUV6QQ?oc=5",
+      "date": "2026-12-18T18:30:03.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "date": "2026-12-18T16:03:45.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Unofficial PC port of GTA VI launched on 10-year-old GeForce GTX 1060: with FSR 3 the game delivers up to 50 FPS",
       "outlet": "dev.ua",
@@ -13754,10 +13803,10 @@
       "via": "Google News"
     },
     {
-      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "date": "2026-12-18T10:56:21.000Z",
+      "title": "GTA VI PC Ports Split: 2 Branches, 0 Rockstar Approvals",
+      "outlet": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanRaNjY5MmFGYXhtaVFrTng2dzFNcFdySjBHTGlEZEIxOWdpenRIeHVkWFl3VUZ0Vndhck5XSDF1aF9VcmpJbnF6ZTc3ZEJ5MjZJVXQ0ckxwN0hjYl9NRVV1OFQ3U3MxazBKYXBjaDFNUFAzdHFqR1BkeXA1bVhfNkFndENtZDVwVlplMllHdFpwdm9nR0FB?oc=5",
+      "date": "2026-12-18T11:27:55.000Z",
       "via": "Google News"
     },
     {
@@ -13807,6 +13856,20 @@
       "outlet": "Notebookcheck",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEMyaEtlQXI3QUNIc01pZW1tU2JpTVEyZWZGWEFnZUIzRjBYTUtTdVdVTEtnM0dfS3E3Wl9HaGxHd3l1dFhzV3lPZWRla2xfdWtCRHZDQXV3MnRVMlY5dnVWZWNMZGdmUXIwMlpZaGlvWUFHeGpDVFhrNFpQWU02eFRVZGszZU11Y183bEdDX244blNwYlpkbW5FTE5ZNlJSRTA2OWRJSElNdWhEZDRwQVljUEZxajRWemJ4dw?oc=5",
       "date": "2026-12-18T02:16:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "How Players Are Running GTA 6 on PC!",
+      "outlet": "Sports Gamers Online",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEtPSWRoSXRNaUgwbG02cnlmc2VxbENCel8yeWgyTGI5bXJBZHJKN2pQU1pwWExWTXZnWkV5T1BIamlSdFhZTDlSLXIzUWlFa1VjbDhYXzViVEZzMjlXR0R3YUtOY1ZOX3FsV3k4aU9IWEt4STljSW1weXNFYjctSWtHOUlTa18xSGhmRFd6c0ZEd0loeUZwY1VqSjMwVXhZb3dJd0RoeGVBTnR5OXfSAbMBQVVfeXFMUGVnVm9hRzJCV0MxSWNuNkN3Wk40ZmVad2pvLXpBUElNalAwMkFacTQtYzd0ZEdDNC1tZWxKTjBIUFVpYVZkTmQwdWZDUG5NWWJfUGZhQzljejhhZDAtU3ZuOUNMM0tfZ1otUXRza2xGTjlYNC1zS3RfbjB1Y1YwUVFjUXM5aG01QWhUaWo2dXVCQzlBZ1loZ2loQnZ0TWc0LWJqSGd4TlhsUG95Q1MyekNzV00?oc=5",
+      "date": "2026-12-18T01:36:45.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Players Are Already Running GTA 6 on PC. Here’s What’s Actually Happening",
+      "outlet": "Sports Gamers Online",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQUFFckphMFJqejhqbTBodkdWc1hXb1FLUVBfcm9KSE93SVhwUkN5UHhMaWJDTDlsNGRoUzY2UDRfUmw3X3BtNFlxM3l5aXNBNG01WmVJVGVaZlpuVjB4SVNIYzY2UEZhamNINnhabGVIdXNMNWNIb3NhTjlpU2kyZGRqMWFNZzU4QkszN1liR2E2MWZGLWgtQUJ3T2Q5bUd5d2o2M0ozdS1OT2NiZkdNb9IBtgFBVV95cUxQYVBXQWZTZl9wYVN3S28tQ0tRQjRvNC13M2RlbmRwdzFFZlpXRk9CQ3d0VDNYRUh5WmhlbVMtbHZ5ZXJxbmZ4MHpwZ3VvdlFXMGE4em8wUUV1azdBanBJeExtUnczQnpXWGo2d05RQzJEeGJoZDJqblRwTUd5YS1YelN1Z1lDdVFiRHlwMUNkemx0QmdWTzk4SFprMThGcU96ellBaWNaWDhiSWtVeFByTTRqRkhPZw?oc=5",
+      "date": "2026-12-18T01:30:00.000Z",
       "via": "Google News"
     },
     {
@@ -13905,34 +13968,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRF9EQ3lLbGpfWTRiSGQ0WFhZYlRIWm5BSDlmbFAwMzI2VGx1cWFnSVZjWDR2TGg0aXRTc05paXNhZURvcXRFcExzbUt3OXFCSlR1UGUxV3luOU1FVlBSX2ZzSUUzVUFFNWd5LVBYemMtR2FQMXZ2Uko3VlVteER0djVtV3NFcGRJN1J0V2tNMmFXSl9nZjF0eGRzcEs?oc=5",
       "date": "2026-12-17T15:07:40.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-      "outlet": "IGN Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdjVrUU9kVGhfejFqVkloR1F2R3FaV2hXRTdLMUNOM1dlX0ppQkVRYUdCeXEtQ1oxWHJTcUlIYXc5OWxhMUdOU0ZuMWJ0WVlNSTJ3Vlg5b3lNekdsWlJITGZZYnk1aDFSNUl2V0d5MEhfN2F2Q1NMOEVpTjdDUGdnOElYQ1lmNFpQbzhxRU15TnE1N0wxbTB2VlpxZ2wtc1lSTm5BUGdtSFVmS2k4Ym9SSFNDV1YxZUFDWTIwVXhTd3o5UzFLeUN4ME84eUYxTUMxa2NseGhqSmRqcTRuZVB1V19uOXpCaVU?oc=5",
-      "date": "2026-12-17T15:03:50.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 fans brace for huge Netflix reveal after major gameplay leaks",
-      "outlet": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGd2X1otUDdfZTNSZHZia3ctR3JMUkdEMGI2WngwUjR4VTItZktFNTNveENaamY3Z1cyRDFJWFlLY29wQnZTNFVieW1fbEhRd3FWMU1ta2t2MDNycm1WSVZUNTdNLXc3UVRTRjdKLWc1UGZMcnJra3JyWXJFMG5WQ3ZUd2hyc1ZfXzVIekNObUo1Tkpfb3pvOHA0R1JWdzBkYXhwbU1R?oc=5",
-      "date": "2026-12-17T14:48:06.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 on PC Could Be Rough: Ryzen 3600 vs. 5800X3D Revisited Photo Gallery",
-      "outlet": "TechSpot",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTEtINHpBTHZ6OFdqS2EyTTFSWWwySjN0S1ZqbTAtTzctNFVJZzA3Rkl5TTJqZHdKMnpxUXBsYUJGSzY5eUh6c3hfTFByVGNkYVJkeGkxeUhlR25aaGdRczZXOGY5djd3SE1EZFFydXo3cEpR?oc=5",
-      "date": "2026-12-17T14:29:48.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Cyberleek Leaks Lucia Customization & GTA 6 NPC Density",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU91VnJldnVFcV9OZ1p6NHNoM3FJZFFJbGpWWnVoUmEtM3h3ellYa0xnZ2Y0UDA2R2JkU0N6YW9LVXpiNGxRMWNrMFNUUGcyaDFyWWo0MkdxTEtaOTc3bTBUWUNOTjVILUxZSmZIdEd0eVZ3cWJXVnlHYTA5aTRicDNkNmVlUQ?oc=5",
-      "date": "2026-12-17T14:00:03.000Z",
       "via": "Google News"
     }
   ],
