@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:11:29.205Z",
+  "updated": "2026-12-24T03:57:59.194Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2476,7 +2476,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-23T19:16:51Z",
+        "pushedAt": "2026-12-24T01:50:20Z",
         "commits7d": 22,
         "archived": false,
         "missing": false,
@@ -2484,14 +2484,14 @@
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "bb487847d6ff4baec8792173db5757572478bc6f8afb9a666c8a2c21bd4df06b",
+      "readmeSha": "1273ea755fc7ea002a01a3d2aeacda820024f98636f693fe9b343c297ccf1501",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-23"
+      "readmeChangedAt": "2026-12-24"
     },
     {
       "id": "scarab",
@@ -3400,7 +3400,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 216,
-        "pushedAt": "2026-12-24T00:57:51Z"
+        "pushedAt": "2026-12-24T03:34:12Z"
       }
     },
     {
@@ -3471,7 +3471,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1344,
+        "stars": 1348,
         "pushedAt": "2026-12-23T21:49:39Z"
       }
     },
@@ -3754,7 +3754,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 59,
+      "stars": 60,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -10252,13 +10252,6 @@
       "pushedAt": "2026-12-05T15:15:04.444Z"
     },
     {
-      "repo": "TechFixFL/Console-Repair-Toolkit",
-      "reason": "thin (substance 4)",
-      "auto": true,
-      "seenAt": "2026-12-05",
-      "pushedAt": "2026-12-05T18:24:38Z"
-    },
-    {
       "repo": "Oceannodusk38/GTA-VI-Victory-Nvidia-AMD-Recompile",
       "reason": "no real README",
       "auto": true,
@@ -14004,18 +13997,32 @@
       "pushedAt": "2026-12-23T22:00:19Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-24",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "SplitScreen-Me/splitscreenme-nucleus",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-24",
       "pushedAt": "2026-12-17T23:34:14Z"
+    },
+    {
+      "repo": "TechFixFL/Console-Repair-Toolkit",
+      "reason": "thin (substance 17)",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-24T02:02:48Z"
+    },
+    {
+      "repo": "bigFloofster/completionistVI",
+      "reason": "thin (substance 28)",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-20T18:46:55Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -14062,7 +14069,7 @@
     {
       "date": "2026-12-24",
       "kind": "new",
-      "text": "Scout spotted CyberZBrutal/larp-brutal (possible effort, substance 77)."
+      "text": "Scout spotted CyberZBrutal/larp-brutal (possible effort, substance 75)."
     },
     {
       "date": "2026-12-24",
@@ -14327,7 +14334,7 @@
     {
       "date": "2026-12-24",
       "kind": "new",
-      "text": "Scout spotted lhl1/gtb6-xbox-reverse-toolkit (tool, substance 42)."
+      "text": "Scout spotted lhl1/gtb6-xbox-reverse-toolkit (tool, substance 41)."
     },
     {
       "date": "2026-12-24",
@@ -14733,9 +14740,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-24T01:11:29.205Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 180 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-24T01:11:29.205Z",
+    "lastRun": "2026-12-24T03:57:59.194Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 181 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-24T03:57:59.194Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -14841,7 +14848,14 @@
       "title": "GTA VI PC Vodka Port Shut Down – A New Version Launched Hours Later",
       "outlet": "eTeknix",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0dSUlZqdFFxdmZpWDc2NjhGOVQ5dk9PZzlYbjFYTDVUcHN2d2tsNUFLa2xBQ3FiTW9aNG94a29iNVpULU5xVjU2Skg0UHFDZnVUVTZkRFBZcVpZS1RZZEVfcmNBaGV6c2Q0V085ZXhwY2VGVldsTWRQMnhZaVB1bmtWMU1LeTVkSnVSM2VQT0hoamFf?oc=5",
-      "date": "2026-12-23T08:51:53.000Z",
+      "date": "2026-12-23T09:01:40.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Leak 13 Reveals Beach Gameplay as Cyberleek Threatens Prologue Spoilers",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFU3VmZVeUFwdmdPc0xzQURCZ2dvc2d5RVYzNE9YdklWTDQyNUJoX2ZKMTZYU2Z0QzJkRTJqTTZMSFFDMlM0WjhDNmhTRjlfbVBVdUNvSzdUekRVY3ZqUkxvbVRuTW1ydTJ5NHlPWVRHUFh2LWdDRm0xb3pmN0QxRF96bHFVSHU4Q05tcVQxemdJYXhuVDY4cTJOYlpwQ1NvY3ZYM0VR?oc=5",
+      "date": "2026-12-23T08:37:37.000Z",
       "via": "Google News"
     },
     {
@@ -14940,13 +14954,6 @@
       "outlet": "Notebookcheck",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbklydDJXamJfUkpTbjliOVJvUUZQNzR5alpXQy0wbnVSQkNic1BmZTNEZWtILWY4cDRnQ29TbUhUSW1ZWTV3YmhlSzRSdF9JSmtNTkVRcXlMQmlOVWhxclFCNnZFQmhyRmlITVMydHdnX1NhZ3dyTFRycW5LVEdaQWpsVkt3Ul9SN2MtajJPTWFncnU5cDY2QUgwb1hXZUZFS1RNRFJ6c0UxUmRKSlFtaVNSRnNIblg1R1V3ZnE1UFM2VjZV?oc=5",
       "date": "2026-12-22T23:41:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "VODKA v0.9.0 STABLE update for GTA 6 on PC reduced frame rate variance by 91% and set the VRAM threshold at 8GB.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUTRtREpnTS1LUHE4aVFlMzd6aUZUX244eklEbHlCSFNia1E2YUcxLVRERDI3dmtnYzIycnhtZ2RLMkF3a1BaYjJqWnF4MkJQeU11TUZPNWRyWHo2LTNWRldrRkxqTUlZckZxMXFlV3ZXRGh0cUJNSFRuMzlDSlRmbURvYkJ1ek5yRjh3Mkx2eEsxMlI5bWhLUmx3S0JTY0Z3dEJIaVpCZXN5akZGdkRhNWRnbU53WUZnS1c2NDVnYjJaVlhYYTZIaDBQTVBobVlXMUtrbzRkTFNhYXVYdVZ0Rw?oc=5",
-      "date": "2026-12-22T20:20:08.000Z",
       "via": "Google News"
     }
   ],
