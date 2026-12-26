@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:05:19.455Z",
+  "updated": "2026-12-26T09:45:38.680Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2367,7 +2367,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 254,
+        "stars": 255,
         "forks": 17,
         "openIssues": 15,
         "createdAt": "2026-11-20T00:25:27Z",
@@ -2477,7 +2477,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-26T01:43:00Z",
-        "commits7d": 22,
+        "commits7d": 21,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3399,7 +3399,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 226,
+        "stars": 227,
         "pushedAt": "2026-12-26T00:59:56Z"
       }
     },
@@ -3471,7 +3471,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1372,
+        "stars": 1374,
         "pushedAt": "2026-12-23T21:49:39Z"
       }
     },
@@ -12075,13 +12075,6 @@
       "pushedAt": "2026-12-17T03:43:49Z"
     },
     {
-      "repo": "Whattaxes/Vice-Vault",
-      "reason": "thin (substance 0)",
-      "auto": true,
-      "seenAt": "2026-12-17",
-      "pushedAt": "2026-12-17T03:45:21Z"
-    },
-    {
       "repo": "xXxStronicxXx/gta6-companion",
       "reason": "no real README",
       "auto": true,
@@ -14298,11 +14291,39 @@
       "pushedAt": "2026-11-05T18:14:09Z"
     },
     {
+      "repo": "zinpod/Fireball-2.0",
+      "reason": "thin (substance 34)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T08:47:43Z"
+    },
+    {
+      "repo": "uh616/gta6-interactive-map",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T09:45:46Z"
+    },
+    {
+      "repo": "Whattaxes/Vice-Vault",
+      "reason": "thin (substance 14)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T09:04:53Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-26",
       "pushedAt": "2026-12-25T23:44:56Z"
+    },
+    {
+      "repo": "gitlab.com/ozkanneren/veyra",
+      "reason": "thin (substance 29)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T09:31:52.538Z"
     }
   ],
   "changes": [
@@ -14439,7 +14460,7 @@
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 78)."
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 76)."
     },
     {
       "date": "2026-12-26",
@@ -14529,17 +14550,17 @@
     {
       "date": "2026-12-26",
       "kind": "new",
+      "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "new",
       "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-26",
       "kind": "new",
       "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "new",
-      "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
     },
     {
       "date": "2026-12-26",
@@ -15036,9 +15057,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-26T07:05:19.455Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 165 new candidates, 0 flagged, 1 errors.",
-    "lastDmcaCheck": "2026-12-26T07:05:19.455Z",
+    "lastRun": "2026-12-26T09:45:38.680Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 165 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-26T09:45:38.680Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
