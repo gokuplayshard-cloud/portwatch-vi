@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:09:39.646Z",
+  "updated": "2026-12-27T03:57:17.846Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3400,7 +3400,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 229,
-        "pushedAt": "2026-12-26T00:59:56Z"
+        "pushedAt": "2026-12-27T03:10:43Z"
       }
     },
     {
@@ -3754,7 +3754,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 62,
+      "stars": 63,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -14382,13 +14382,6 @@
       "pushedAt": "2026-12-20T16:48:31Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-27",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "partydeck/partydeck",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14401,6 +14394,27 @@
       "auto": true,
       "seenAt": "2026-12-27",
       "pushedAt": "2026-12-26T23:17:34.608Z"
+    },
+    {
+      "repo": "Wallsy19/scorpion-emu",
+      "reason": "thin (substance 18)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T01:56:20Z"
+    },
+    {
+      "repo": "Arjun-Ingole/hop",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-25T19:16:54Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
@@ -14408,11 +14422,6 @@
       "date": "2026-12-27",
       "kind": "new",
       "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "new",
-      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
     },
     {
       "date": "2026-12-27",
@@ -14427,7 +14436,7 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 97)."
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 96)."
     },
     {
       "date": "2026-12-27",
@@ -14443,6 +14452,11 @@
       "date": "2026-12-27",
       "kind": "new",
       "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 35)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "new",
+      "text": "Scout spotted Dgiego38/gta6-ios-port (possible effort, substance 47)."
     },
     {
       "date": "2026-12-27",
@@ -14632,17 +14646,17 @@
     {
       "date": "2026-12-27",
       "kind": "new",
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "new",
       "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
     },
     {
       "date": "2026-12-27",
       "kind": "new",
       "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-27",
@@ -14662,7 +14676,7 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted kyzarlua/vaelor (possible effort, substance 90)."
+      "text": "Scout spotted kyzarlua/vaelor (possible effort, substance 78)."
     },
     {
       "date": "2026-12-27",
@@ -15142,9 +15156,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-27T01:09:39.646Z",
+    "lastRun": "2026-12-27T03:57:17.846Z",
     "lastSummary": "17 refreshed, 0 READMEs changed, 172 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-27T01:09:39.646Z",
+    "lastDmcaCheck": "2026-12-27T03:57:17.846Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -15200,7 +15214,7 @@
     {
       "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
       "outlet": "Tom's Hardware on MSN",
-      "link": "https://www.msn.com/en-us/technology/hardware-and-devices/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds/ar-AA2kmObh",
+      "link": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds/ar-AA2kmObh",
       "date": "2026-12-26T03:25:00.000Z",
       "via": "Bing News"
     },
