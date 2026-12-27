@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:01:56.632Z",
+  "updated": "2026-12-27T09:48:35.466Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2745,7 +2745,8 @@
         "pushedAt": "2026-11-25T06:00:33Z",
         "commits7d": 0,
         "archived": false,
-        "missing": false
+        "missing": true,
+        "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
@@ -3471,7 +3472,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1381,
+        "stars": 1384,
         "pushedAt": "2026-12-26T23:57:41Z"
       }
     },
@@ -3481,7 +3482,7 @@
       "kind": "Asset explorer",
       "desc": "Read-only Python toolkit: browse your packages and extract textures, audio, video and shaders.",
       "stats": {
-        "stars": 29,
+        "stars": 30,
         "pushedAt": "2026-12-16T00:49:16Z"
       }
     },
@@ -3754,7 +3755,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 63,
+      "stars": 66,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -14424,18 +14425,32 @@
       "pushedAt": "2026-12-27T06:28:56Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-27",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "gitlab.com/ChrissNeo/gta-6-windows-phone-notifications",
       "reason": "thin (substance 0)",
       "auto": true,
       "seenAt": "2026-12-27",
       "pushedAt": "2026-12-27T06:16:12.593Z"
+    },
+    {
+      "repo": "Haypper/H4YZ1N-ConsoleTV",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T07:48:54Z"
+    },
+    {
+      "repo": "PyroOurson/GTA-VI",
+      "reason": "thin (substance 34)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-26T13:24:24Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
@@ -14562,7 +14577,7 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted exefer/vodka-runner (possible effort, substance 69)."
+      "text": "Scout spotted exefer/vodka-runner (possible effort, substance 68)."
     },
     {
       "date": "2026-12-27",
@@ -14602,7 +14617,7 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted Princemachiavelli/nix-vodka (possible effort, substance 49)."
+      "text": "Scout spotted Princemachiavelli/nix-vodka (possible effort, substance 48)."
     },
     {
       "date": "2026-12-27",
@@ -14667,6 +14682,11 @@
     {
       "date": "2026-12-27",
       "kind": "new",
+      "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "new",
       "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
@@ -14678,11 +14698,6 @@
       "date": "2026-12-27",
       "kind": "new",
       "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "new",
-      "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
     },
     {
       "date": "2026-12-27",
@@ -15177,12 +15192,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-27T07:01:56.632Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 172 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-27T07:01:56.632Z",
+    "lastRun": "2026-12-27T09:48:35.466Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 171 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-27T09:48:35.466Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 Leak Points to a Hidden Reduce Vignetting Setting",
+      "outlet": "Happy Gamer",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TcFluRDZTRERtR2QyWFc4VU1fZHRqUlNPN1lZUFY3Xy0ydUI5NW1rM1dGUDJqdDJseFpTank3S2ZCTllsU3VoS21zUHpCSzJtanhnSk9adjdGVkF6VVRuQVV3WGRrVzVaN1VDTHJta2F2YzdL?oc=5",
+      "date": "2026-12-27T08:57:46.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Online Datamine: 4 Claims, 0 Rockstar Quotes",
+      "outlet": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXRlVFM0cFhFZmU0NFBwLXJfOGxVQUg4eWxHa3lIOEhLMzNvVDdjQVRmY01YQ2N4eTF1MXhieGpFMWs2NEQ5YWVOeld1T3I4OXNyM2NEOUhYdnJGYnpvMlFRb1Q5WXl1Sk1rU0p4eFdEU1RBU2F6LWdMS3RkNndBWDJ3WUhMazMzRXFocFIxdnlCdTI5VmVoa3JGTQ?oc=5",
+      "date": "2026-12-27T07:53:28.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Fans Reportedly Find the Exact Spot From a 2021 Leaked Screenshot",
       "outlet": "Happy Gamer",
@@ -15202,6 +15231,13 @@
       "outlet": "GameGPU",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlNuNzhSX0JKZmJERUJibGlwcHVidnVOaDlxVnJvdEQtbVBuV041YTVjSDc1N3Z5Z0x5VWxQejdESXU4Qno0eVZVOTU4U3lBZWNZaFR3V0UydUFZVENYclJ5bzgzQUxTM1lFMjFuaWtYYVY0dHR2Uk4wYmJOMVg5SExtdmQxRVExV3pMUi1OSU41OXJoZnctZEdKcmg4U3FUYXZFTXFRUWdjYVdOUG1jSA?oc=5",
       "date": "2026-12-26T16:48:15.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Cyberleek Leaks Lucia Customization & GTA 6 NPC Density",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU91VnJldnVFcV9OZ1p6NHNoM3FJZFFJbGpWWnVoUmEtM3h3ellYa0xnZ2Y0UDA2R2JkU0N6YW9LVXpiNGxRMWNrMFNUUGcyaDFyWWo0MkdxTEtaOTc3bTBUWUNOTjVILUxZSmZIdEd0eVZ3cWJXVnlHYTA5aTRicDNkNmVlUQ?oc=5",
+      "date": "2026-12-26T15:41:10.000Z",
       "via": "Google News"
     },
     {
@@ -15370,27 +15406,6 @@
       "outlet": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOb0Y1eGZMb3M2Q3VHZlJrOEZqVWVzamJ6UV9QU2JTOWpDMmZReFlGdUJBZVU3ZDdPSU1wcnFDSy1Ja0xCUEY3V2VEclZHRWpQSXB5c2hvUWc5em9LSzdMSVdRNlhkbThmR281eHNybDUzUUlFVWdzbGhSckZhX2xjazBTRWtrOUlfdjZSTkdtTmxqbF9fVEZQTEJ6bFVrNWNscjNiWjZXSFdIYWpuRDlQblVuSVk1V18wRmZQRDJuU05OYml0cVN0VkRpY1lWa2l0SG81bzkybENIYzR1Z1Q5TzI0elQ0Y08tb0xHZ0ZGVWtCaUk0aUFF0gH8AUFVX3lxTE1FdTlKb1g5MFI5WFNFM0REeUUzaWRDYlVLd3lPU3duMlVWRmhZNFF1RFdlbDEyME8wYTVWUTdXaU1sQUplaU1UMWt0a1ZSakhvQ1ZqMDh5TzlrcnpQWGdDMldPN0lkamMzMV9pLW1KQjU0QU5fZTZKQWVPUExCYk00N0YwYUp2cEEwdHdGdmVBUzZIN0k0YjJCandRWWVFVEgycEpBb3IyNUIwdlJZbmFtVi0wTjJDb25NcENUSmVjQWN4dFRzcnNtdEdxN0xYVXA5ajhwWXZKRFlVbGZva05uTWF3bGp1R0wtV3U2OG0wS0txNUxJb1B4dFhRWA?oc=5",
       "date": "2026-12-25T12:26:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Vodka, the Leading Unofficial GTA 6 PC Port, Ends Development",
-      "outlet": "destroy all fanboys!",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEFZSkY0UmVLLUpubjQ3R0Nnd2tPck51cFBJdnA2bmxSa0JiTlZvSDRnS3pDc2Z6LTdGZXRGTWV2SkdpSFJ3bUxXN2tUMURrUTRVdEVnQVRIYmJ1N3RVOEF3MzZGb0ZqNThKajJ4MWlscWdMc2xiZDZMdUlJZ1RQc2ZEcGg3eHM?oc=5",
-      "date": "2026-12-25T11:15:15.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Buying a New Gaming PC This Holiday? Check If It’ll Run GTA 6 First Using This Tool",
-      "outlet": "Beebom",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HeFZmVnZDY0Y5LXJPbHcxdjJsUnhkaFFVMWFOVERDVlpBX2pFX0FtUHNZdmlxM1dpR1BwTGFzbGp5RnVaMHVmdTZmYjZNb0drbmhCM2VWMNIBXEFVX3lxTE05UWFuRmdJa3kxdGVJb2E3akUxSTRzcGhBeFo3WEJBSGpfci1idWJiYTlSTnZfVkpNOFlTMXpfQnlZZlA3NmozZUFWWkRpVTBPZzlXRmNBXzlBV1li?oc=5",
-      "date": "2026-12-25T09:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Leak Reveals Hundreds of Missing Vehicles",
-      "outlet": "BeritaJejaring.co.id",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xODAtQ21zcnBPbGtlbzZZS1BxeTZseDQ5UnJPSkVZNlZDcG44SjExbThPOXdWOEYtUVZtUmFETEY3NnlNZGwzOGJKVGJEa01GSG9mbnRYU3VCOTRhVXJ1cmN6d0o2MzlqMHVn?oc=5",
-      "date": "2026-12-25T08:29:34.000Z",
       "via": "Google News"
     }
   ],
